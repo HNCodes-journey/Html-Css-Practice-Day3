@@ -1,0 +1,58 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+}
+
+.form {
+  width: 400px;
+  background: white;
+  padding: 20px;
+  margin: 40px auto;
+  border-radius: 8px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.radio input,
+.checkbox input {
+  width: auto;
+  margin-right: 5px;
+}
+
+.btns {
+  text-align: center;
+}
+
+input[type="submit"],
+input[type="reset"] {
+  width: 45%;
+  padding: 8px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+input[type="submit"] {
+  background: #4CAF50;
+  color: white;
+}
+
+input[type="reset"] {
+  background: #f44336;
+  color: white;
+}
